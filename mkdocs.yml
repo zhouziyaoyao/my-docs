@@ -1,0 +1,21 @@
+site_name: 开源软件开发课程文档
+site_description: 开源软件开发实验七 GitHub Actions 自动部署静态文档
+site_author: 周紫瑶
+
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: indigo
+
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 使用指南: guide.md
+  - API参考: api.md
+
+markdown_extensions:
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
